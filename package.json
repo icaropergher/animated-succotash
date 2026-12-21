@@ -1,0 +1,27 @@
+{
+  "name": "scheduler",
+  "private": true,
+  "license": "MIT",
+  "packageManager": "pnpm@10.11.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "doctor": "node scripts/doctor.mjs",
+    "factory:validate": "node scripts/validate-factory.mjs",
+    "factory:labels": "node scripts/factory-labels.mjs",
+    "factory:risk": "node scripts/factory-risk.mjs",
+    "db:setup": "pnpm --filter api db:setup",
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm --filter api test",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "playwright": "^1.66.0",
+    "prettier": "^3.4.2",
+    "yaml": "^2.9.1"
+  }
+}
